@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">Web Design & Dev Course</div>
+        <div class="menu">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="service.html">SERVICE</a></li>
+                <li><a href="design.html">DESIGN</a></li>
+                <li><a href="contact.html" class="active">CONTACT</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Contact Section -->
+    <div class="main-contact">
+        <!-- Left Info Section -->
+        <div class="contact-info">
+            <h2>Contact Information</h2>
+            <p><strong>Office:</strong> Sakinaka Metro Station</p>
+            <p><strong>Email:</strong> center091113@gmail.com</p>
+            <p><strong>Phone:</strong> +91 9987608674</p>
+            <p><strong>Other Details:</strong> Available Mon-Sat, 9am-10pm</p>
+        </div>
+
+        <!-- Right Contact Form Section -->
+        <div class="contact-form">
+            <h2>Send Us a Message</h2>
+            <form action="https://formspree.io/f/mvgwbjya" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+
